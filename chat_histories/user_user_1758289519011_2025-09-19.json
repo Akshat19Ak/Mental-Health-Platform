@@ -1,0 +1,53 @@
+{
+  "user_id": "user_1758289519011",
+  "date": "2025-09-19",
+  "sessions": [
+    {
+      "timestamp": "2025-09-19T19:15:27.431043",
+      "user_message": "I am feeling stressed",
+      "bot_response": "It sounds like you're carrying a heavy load right now. Stress can be overwhelming, especially when it feels like everything is piling up. Can you tell me a bit more about what's causing your stress? Is it schoolwork, a specific assignment, or something else entirely?\n\nIn the meantime, I want you to know that you're not alone, and it's okay to feel this way. Many students face stress and pressure during their time in college. Remember that it's normal to feel overwhelmed, and there are ways to manage and cope with it.\n\nHave you tried any stress-reducing techniques before, such as deep breathing, exercise, or meditation?",
+      "sentiment_analysis": {
+        "sentiment": "Neutral",
+        "polarity": 0.0,
+        "subjectivity": 0.0,
+        "mental_health_keywords": {
+          "stress": 1
+        },
+        "mental_health_flags": [
+          "stress_indicators"
+        ],
+        "risk_level": "low",
+        "timestamp": "2025-09-19T19:15:27.020724"
+      },
+      "session_id": 1
+    },
+    {
+      "timestamp": "2025-09-19T19:16:11.983786",
+      "user_message": "no, I have my sih tommorow and still lot to be prepared and its causing me anxiety",
+      "bot_response": "It sounds like you have a big exam coming up, and the pressure to prepare is causing you a lot of anxiety. It's normal to feel this way, especially when there's a lot at stake. It's great that you're acknowledging your anxiety, as that's the first step to managing it.\n\nLet's break down your preparation plan for tomorrow's exam. What have you done so far to prepare, and what still needs to be done? Sometimes, making a list or creating a study schedule can help you feel more in control.\n\nAlso, have you tried any relaxation techniques to help calm your nerves? Techniques like progressive muscle relaxation, visualization, or guided imagery can be really helpful in managing exam anxiety.\n\nRemember, it's okay to feel anxious, but it's not okay to let it overwhelm you. You've got this! What's one thing you can do right now to take a small step towards feeling more prepared and calm?",
+      "sentiment_analysis": {
+        "sentiment": "Neutral",
+        "polarity": 0.0,
+        "subjectivity": 0.0,
+        "mental_health_keywords": {},
+        "mental_health_flags": [],
+        "risk_level": "low",
+        "timestamp": "2025-09-19T19:16:11.349091"
+      },
+      "session_id": 2
+    }
+  ],
+  "daily_sentiment_summary": {
+    "sentiment_counts": {
+      "Positive": 0,
+      "Negative": 0,
+      "Neutral": 2
+    },
+    "risk_levels": {
+      "low": 2,
+      "medium": 0,
+      "high": 0
+    },
+    "last_updated": "2025-09-19T19:16:11.995335"
+  }
+}

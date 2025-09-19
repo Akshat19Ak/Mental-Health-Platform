@@ -1,0 +1,39 @@
+{
+  "user_id": "student_final_test",
+  "date": "2025-09-19",
+  "sessions": [
+    {
+      "timestamp": "2025-09-19T18:31:14.942391",
+      "user_message": "I'm feeling overwhelmed with college stress and having trouble sleeping. Can you help me?",
+      "bot_response": "It sounds like you're carrying a heavy load, and it's impacting your sleep. That can be a vicious cycle, right? Stress can make it hard to fall asleep, and lack of sleep can make it harder to cope with stress.\n\nCan you tell me a bit more about what's causing your stress? Is it academic pressure, social demands, or something else entirely? And how long have you been struggling with sleep?\n\nIn the meantime, here are a few quick tips that might help:\n\n1. **Establish a bedtime routine**: Try to wind down with a calming activity, like reading, listening to soothing music, or taking a warm bath.\n2. **Stick to a sleep schedule**: Go to bed and wake up at the same time every day, even on weekends.\n3. **Create a sleep-conducive environment**: Make your bedroom a sleep haven by keeping it cool, dark, and quiet.\n4. **Limit screen time before bed**: Try to avoid screens for at least an hour before bedtime, as the blue light can interfere with your sleep.\n\nRemember, taking care of your sleep is crucial for managing stress. Let's work together to find a solution that works for you.\n\nHow do you usually spend your evenings? Do you have any pre-bedtime routines that help you relax?",
+      "sentiment_analysis": {
+        "sentiment": "Neutral",
+        "polarity": -0.2,
+        "subjectivity": 0.2,
+        "mental_health_keywords": {
+          "stress": 1,
+          "support": 1
+        },
+        "mental_health_flags": [
+          "stress_indicators"
+        ],
+        "risk_level": "low",
+        "timestamp": "2025-09-19T18:31:14.184186"
+      },
+      "session_id": 1
+    }
+  ],
+  "daily_sentiment_summary": {
+    "sentiment_counts": {
+      "Positive": 0,
+      "Negative": 0,
+      "Neutral": 1
+    },
+    "risk_levels": {
+      "low": 1,
+      "medium": 0,
+      "high": 0
+    },
+    "last_updated": "2025-09-19T18:31:14.942461"
+  }
+}

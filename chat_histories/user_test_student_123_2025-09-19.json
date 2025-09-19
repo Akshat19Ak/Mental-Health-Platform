@@ -1,0 +1,40 @@
+{
+  "user_id": "test_student_123",
+  "date": "2025-09-19",
+  "sessions": [
+    {
+      "timestamp": "2025-09-19T18:30:16.462942",
+      "user_message": "I've been feeling really anxious about my upcoming exams and I can't sleep at night. I feel overwhelmed.",
+      "bot_response": "I'm here to help, but I'm experiencing some technical difficulties right now. Could you please try again? In the meantime, if you're feeling distressed, please consider reaching out to your campus counseling center or a trusted friend. Error: Error code: 400 - {'error': {'message': 'The model `llama3-8b-8192` has been decommissioned and is no longer supported. Please refer to https://console.groq.com/docs/deprecations for a recommendation on which model to use instead.', 'type': 'invalid_request_error', 'code': 'model_decommissioned'}}",
+      "sentiment_analysis": {
+        "sentiment": "Neutral",
+        "polarity": -0.25,
+        "subjectivity": 1.0,
+        "mental_health_keywords": {
+          "anxiety": 1,
+          "stress": 1
+        },
+        "mental_health_flags": [
+          "anxiety_indicators",
+          "stress_indicators"
+        ],
+        "risk_level": "low",
+        "timestamp": "2025-09-19T18:30:16.060363"
+      },
+      "session_id": 1
+    }
+  ],
+  "daily_sentiment_summary": {
+    "sentiment_counts": {
+      "Positive": 0,
+      "Negative": 0,
+      "Neutral": 1
+    },
+    "risk_levels": {
+      "low": 1,
+      "medium": 0,
+      "high": 0
+    },
+    "last_updated": "2025-09-19T18:30:16.463020"
+  }
+}

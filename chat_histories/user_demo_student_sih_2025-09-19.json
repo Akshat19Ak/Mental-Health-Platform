@@ -1,0 +1,40 @@
+{
+  "user_id": "demo_student_sih",
+  "date": "2025-09-19",
+  "sessions": [
+    {
+      "timestamp": "2025-09-19T18:38:57.991447",
+      "user_message": "I'm feeling really overwhelmed with my course load and upcoming exams. I can't seem to focus and I'm having panic attacks.",
+      "bot_response": "It sounds like you're really struggling right now, and I'm here to support you. It's completely normal to feel overwhelmed, especially with a heavy course load and exams on the horizon. Panic attacks can be really scary and debilitating, but know that you're not alone in this feeling.\n\nCan you tell me a bit more about what's been going on and what you think might be contributing to your overwhelm? Is it just the academic pressure, or are there other stressors in your life right now that might be adding to your feelings of anxiety?\n\nAlso, have you talked to your professors or teaching assistants about your struggles? Sometimes, just being upfront about what you're dealing with can help them work with you to find ways to manage your load and reduce your stress.\n\nIn the meantime, I want to suggest a few things that might help you feel more grounded and focused. Have you tried any relaxation techniques, such as deep breathing, progressive muscle relaxation, or meditation? These can be really helpful in calming your nervous system and reducing anxiety.\n\nRemember, taking care of your mental health is just as important as taking care of your physical health. It's okay to ask for help, and I'm here to support you in any way I can.\n\nWhat do you think might help you feel more in control of your stress right now?",
+      "sentiment_analysis": {
+        "sentiment": "Neutral",
+        "polarity": 0.2,
+        "subjectivity": 0.2,
+        "mental_health_keywords": {
+          "anxiety": 1,
+          "stress": 1
+        },
+        "mental_health_flags": [
+          "anxiety_indicators",
+          "stress_indicators"
+        ],
+        "risk_level": "low",
+        "timestamp": "2025-09-19T18:38:57.103740"
+      },
+      "session_id": 1
+    }
+  ],
+  "daily_sentiment_summary": {
+    "sentiment_counts": {
+      "Positive": 0,
+      "Negative": 0,
+      "Neutral": 1
+    },
+    "risk_levels": {
+      "low": 1,
+      "medium": 0,
+      "high": 0
+    },
+    "last_updated": "2025-09-19T18:38:57.991529"
+  }
+}
